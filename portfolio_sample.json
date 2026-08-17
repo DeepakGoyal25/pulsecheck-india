@@ -1,0 +1,9 @@
+{
+  "holdings": [
+    { "ticker": "TCS.NS", "quantity": 10, "sector": "IT Services" },
+    { "ticker": "INFY.NS", "quantity": 15, "sector": "IT Services" },
+    { "ticker": "HDFCBANK.NS", "quantity": 20, "sector": "Banking" },
+    { "ticker": "RELIANCE.NS", "quantity": 8, "sector": "Conglomerate/Energy" },
+    { "ticker": "TITAN.NS", "quantity": 12, "sector": "Consumer Discretionary" }
+  ]
+}

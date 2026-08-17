@@ -1,0 +1,27 @@
+{
+  "IT Services": {
+    "index_ticker": "^CNXIT",
+    "index_name": "NIFTY IT",
+    "peers": ["TCS.NS", "INFY.NS", "HCLTECH.NS", "WIPRO.NS", "TECHM.NS"]
+  },
+  "Banking": {
+    "index_ticker": "^NSEBANK",
+    "index_name": "NIFTY Bank",
+    "peers": ["HDFCBANK.NS", "ICICIBANK.NS", "KOTAKBANK.NS", "AXISBANK.NS", "SBIN.NS"]
+  },
+  "Conglomerate/Energy": {
+    "index_ticker": "^NSEI",
+    "index_name": "NIFTY 50",
+    "peers": ["RELIANCE.NS", "ONGC.NS", "BPCL.NS"]
+  },
+  "Consumer Discretionary": {
+    "index_ticker": "^NSEI",
+    "index_name": "NIFTY 50",
+    "peers": ["TITAN.NS", "TRENT.NS", "DMART.NS"]
+  },
+  "Internet/Consumer Tech": {
+    "index_ticker": "^NSEI",
+    "index_name": "NIFTY 50",
+    "peers": ["ZOMATO.NS", "NYKAA.NS", "PAYTM.NS"]
+  }
+}

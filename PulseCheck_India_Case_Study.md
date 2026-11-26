@@ -1,13 +1,7 @@
 # PulseCheck India: The Plain-English Layer Between Your Portfolio and the Market
 
-### A Product Case Study — India Market Adaptation
-**Prepared by:** [Your Name]
-**Role framing:** Written from the perspective of a Product Leader with 35+ years spanning investment banking and product management
-**Date:** August 2026
 
 ---
-
-## Executive Summary
 
 India now has roughly 13–14 crore unique equity investors and over 21–23 crore demat accounts, up from under 4 crore demat accounts in 2020 — one of the fastest retail-participation expansions of any major market in the world, still adding close to a lakh new accounts a day. But the tools available to this new investor base sit at two extremes: free, execution-focused broker apps (Zerodha, Groww, Upstox, Angel One) that show a number moving with no explanation, or SEBI-registered research/advisory platforms (Tickertape, INDmoney, Univest) that mostly issue buy/sell calls rather than helping someone understand *their own* holdings.
 

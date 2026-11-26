@@ -201,17 +201,6 @@ PulseCheck India's position: the neutral, non-prescriptive explainer that sits b
 
 ---
 
-## 12.5 How This Demonstrates IB-Relevant Skill (Interview Talking Points)
-
-Since this product doubles as a portfolio piece for finance/IB-adjacent interviews, it's worth being explicit about which decisions actually required real analytical fluency, so you can speak to them directly rather than let the product speak for itself:
-
-- **Reading a results release like an analyst, not a headline writer.** Designing the results-breakdown feature (5.3a) required deciding what actually matters in a quarter — separating volume-driven growth from margin-driven growth, and treating management guidance as a distinct data point from the reported numbers. That's the same decomposition used in building a quarterly model update or an earnings note.
-- **Judging proportionality, not just reporting facts.** The "was the reaction proportionate" feature (5.3b) is a judgment call, not a data pull — it requires knowing what a "normal" reaction range looks like for a sector before you can flag an abnormal one. This is the same instinct used in flagging a stock as worth a second look during a coverage update.
-- **Choosing peer sets deliberately.** Comps only mean something if the peer set is right — same business mix, similar size, comparable accounting treatment where possible. Explaining *why* you picked a given 2–3 stock peer set for a sector (and where you'd adjust it, e.g., for a diversified conglomerate vs. a pure-play) is a strong, specific answer to "walk me through how you'd build a comp set," a question IB interviewers ask directly.
-- **Making a defensible build-vs-scope decision on data.** Explicitly not faking consensus-estimate data with a poor substitute, and instead benchmarking against historical trend as a stated interim design choice (5.3, final paragraph), mirrors the kind of "what data do we actually have, and what's honest to build with it" judgment expected of an analyst scoping a model with imperfect inputs.
-- **Respecting the regulatory line around advice.** Section 7 shows you understand the RA/RIA distinction well enough to design a product that stays out of it deliberately — a specific, well-known compliance boundary in Indian capital markets that most product ideas from non-finance candidates don't even know exists.
-
-If asked "what was the hardest part of designing this," the honest, strongest answer is the proportionality-judgment feature (5.3b) — it's the one place the product has to make a real analytical call rather than just present data, and it's worth having a concrete example ready (a real Indian stock's results reaction you've actually analyzed this way) before walking into the room.
 
 ## 13. Closing Note
 
